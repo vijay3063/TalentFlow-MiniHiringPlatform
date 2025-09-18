@@ -7,11 +7,10 @@ import {
   FaYoutube,
   FaDiscord,
 } from "react-icons/fa6";
-import logo from "../assects/hiringlogo.png";
 import { motion } from "framer-motion";
 import { CompanyLogo, upperRowCompanies, lowerRowCompanies } from "../CompanyLogo";
 import Lottie from "lottie-react";
-import JobSearchAnimation from "../assects/job-search.json";
+import JobSearchAnimation from "../assets/job-search.json";
 import CountUp from "react-countup";
 import { useInView } from "react-intersection-observer";
 
@@ -377,7 +376,7 @@ const Home: React.FC = () => {
           {/* Logo + Title */}
           <div className="flex flex-col items-center sm:flex-row sm:justify-center sm:space-x-3">
             <img
-              src={logo}
+              src="/assets/hiringlogo.png"
               alt="TalentFlow Logo"
               className="h-12 w-auto sm:h-14 md:h-16 lg:h-18"
             />

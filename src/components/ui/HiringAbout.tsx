@@ -1,6 +1,6 @@
 import React from "react";
 import Lottie from "lottie-react";
-import HiringImage from "../assects/Hiring.json";
+import HiringImage from "../assets/Hiring.json";
 
 const About = () => {
   return (
